@@ -1,4 +1,4 @@
-﻿--!strict
+--!strict
 -- Gom toan bo AnimationId (R15) ve 1 cho de de thay the bang asset Blender sau nay
 local AnimationConfig = {
     Player = {
